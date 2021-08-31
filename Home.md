@@ -1,4 +1,4 @@
-Welcome to the AirPressurePrediction wiki!
+Welcome to the Air Temperature Prediction wiki!
 
 Deployment Link : http://airpressureprediction-env-1.eba-xdiarrrn.us-east-2.elasticbeanstalk.com/
 
